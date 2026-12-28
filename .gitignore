@@ -1,0 +1,7 @@
+# This is an allowlist to keep local notes and scratch files out of commits.
+*
+!.gitignore
+!README.md
+!search.py
+!test_search.py
+!sample.md
